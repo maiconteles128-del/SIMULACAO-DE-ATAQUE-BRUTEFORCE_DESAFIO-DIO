@@ -116,7 +116,7 @@ Com esse levantamento em mãos, decidi quais módulos do Medusa usar em cada cen
 
 ---
 
-## 3. Cenário A — Força bruta em FTP
+## 3. Cenário A — Brute Force em FTP
 
 Comecei pelo FTP, já que o `vsftpd` estava aberto na porta 21:
 
