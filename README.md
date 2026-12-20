@@ -18,9 +18,8 @@ Caso haja algum erro ou incoerência, peço perdão desde já.
 - [2. Reconhecimento com Nmap](#2-reconhecimento-com-nmap)
 - [3. Cenário A — Força bruta em FTP](#3-cenário-a--força-bruta-em-ftp)
 - [4. Cenário B — Automação de login no DVWA](#4-cenário-b--automação-de-login-no-dvwa)
-- [5. Cenário C — Password spraying em SMB](#5-cenário-c--password-spraying-em-smb)
-- [6. Evidências](#6-evidências)
-- [7. Medidas de mitigação](#7-medidas-de-mitigação)
+- [5. Cenário C — Password spraying em SMB com enumeração de usuários](#5-cenário-c--password-spraying-em-smb-com-enumeração-de-usuários)
+- [6. Medidas de mitigação](#7-medidas-de-mitigação)
 
 ---
 
@@ -271,7 +270,7 @@ smb: \>
 ```
 ---
 
-## 7. Medidas de mitigação
+## 6. Medidas de mitigação
 
 Depois de entender como cada ataque funciona, cheguei nestas recomendações de mitigação:
 
